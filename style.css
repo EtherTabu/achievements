@@ -78,3 +78,39 @@
 @media(max-width:850px){.atlas-method{grid-template-columns:1fr}}
 @media(max-width:570px){.method-steps{grid-template-columns:1fr;gap:17px}.portrait-counts{grid-template-columns:repeat(2,minmax(0,1fr))}.mast nav{gap:7px}.wordmark>span:last-child{font-size:.8rem}}
 @media(max-width:340px){.mast{flex-wrap:wrap;padding:8px 0}}
+
+/* Learning first narrative */
+#learning.section{margin-top:0;padding-top:clamp(18px,3vw,30px);border-top:1px solid var(--line)}
+#learning .chain-stages{grid-template-columns:repeat(3,minmax(0,1fr))}
+.portrait.section{margin-top:clamp(48px,7vw,80px)}
+.atlas-chapter{margin:0 0 clamp(32px,5vw,58px)}
+.award-copy .atlas-problem{margin:0 0 13px;font-size:1.04rem;line-height:1.42;color:var(--white)}
+.final-evidence .chain-stages{display:block;margin-top:20px}
+.final-evidence .chain-rail{display:none}
+.final-evidence .chain-records{grid-template-columns:repeat(3,minmax(0,1fr))}
+.final-evidence .chain-stage{padding-left:0}
+@media(max-width:700px){#learning .chain-stages{grid-template-columns:1fr}}
+@media(max-width:620px){.hero-index{grid-template-columns:repeat(2,minmax(0,1fr))}.final-evidence .chain-records{grid-template-columns:1fr}}
+
+.onward{border-top:1px solid var(--line);padding-top:clamp(18px,3vw,30px)}
+.onward-steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,2vw,24px);padding:0;margin:0}
+.onward-steps li{border-top:1px solid var(--green);padding-top:8px}
+.onward-steps h3{font-size:.95rem;margin-bottom:4px}
+.onward-steps p{color:var(--muted);font-size:.84rem;line-height:1.5}
+@media(max-width:620px){.onward-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:15px}}
+
+.checkpoints{margin:24px 0 32px}
+.checkpoints h3{font:400 clamp(1.45rem,2.3vw,1.9rem)/1.15 var(--serif);letter-spacing:-.03em}
+.checkpoints table{width:100%;border-collapse:collapse;text-align:left;margin:12px 0 6px;font-size:.86rem;color:var(--muted)}
+.checkpoints th,.checkpoints td{padding:9px 10px 9px 0;border-bottom:1px solid var(--line)}
+.checkpoints thead{font:650 .75rem var(--mono);color:var(--green)}
+.checkpoints tbody th{color:var(--ink)}
+.checkpoints td:nth-child(2){font:650 .86rem var(--mono);white-space:nowrap;color:var(--green)}
+.checkpoints a{color:var(--green);font-weight:700;font-size:.8rem;text-underline-offset:3px}
+@media(max-width:520px){
+  .mast{flex-wrap:wrap;gap:8px;padding:12px 0}
+  .mast nav{width:100%;justify-content:space-between}
+  .mast nav a{padding:4px 0}
+  .checkpoints table,.checkpoints td:nth-child(2){font-size:.76rem}
+  .checkpoints th:last-child,.checkpoints td:last-child{padding-right:0}
+}
