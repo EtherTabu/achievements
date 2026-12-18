@@ -13,15 +13,15 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast wrap">
   <a class="wordmark" href="#main"><span class="monogram" aria-hidden="true">JK</span><span>Jordon Krane</span></a>
-  <nav aria-label="Sections"><a href="#award">Award</a><a href="#learning">Learning</a><a href="#archive">Archive</a></nav>
+  <nav aria-label="Sections"><a href="#portrait">Portrait</a><a href="#award">Award</a><a href="#learning">Learning</a><a href="#archive">Archive</a></nav>
 </header>
 <main id="main" class="wrap">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
       <p class="eyebrow"><span></span> RECORD OF ACHIEVEMENT</p>
       <h1 id="hero-title">Independent learning.<br><em>Documented results.</em></h1>
-      <p class="deck">I taught myself to build with AI, work with data, and test what I built. This is the record: who issued each credential, what I learned, and where I put it to work.</p>
-      <a class="button" href="#archive">Explore the archive <span aria-hidden="true">↓</span></a>
+      <p class="deck">Coursework shows what I studied. Atlas shows what I could build, test, and document. Here is the evidence for both.</p>
+      <div class="hero-actions"><a class="button" href="#portrait">See the evidence portrait <span aria-hidden="true">↓</span></a><a class="hero-secondary" href="#archive">Browse all 65 records</a></div>
     </div>
     <aside class="hero-index" aria-label="Highlights from the record">
       <div class="index-head"><span>THE RECORD</span><span>2026</span></div>
@@ -30,12 +30,24 @@
       <div class="index-stat"><b>1st</b><span>individual division<br><strong>IBM AI Racing League</strong></span></div>
     </aside>
   </section>
+  <section id="portrait" class="section portrait" aria-labelledby="portrait-title">
+    <div class="section-head"><div><p class="eyebrow"><span></span> EVIDENCE PORTRAIT</p><h2 id="portrait-title">What I learned. What I proved.</h2></div><p>The outer ring maps the learning record. The Atlas panel shows a different kind of evidence: a result someone else can inspect.</p></div>
+    <figure class="portrait-figure">
+      <img src="achievements-portrait.webp" width="1728" height="1116" alt="Editorial portrait with 65 issuer grouped spokes and a separate Atlas competition result" loading="eager" decoding="async" aria-describedby="portrait-caption">
+      <figcaption id="portrait-caption"><p>One spoke per record. The layers in the center are proportional to issuer counts. Neither measures skill. IBM SkillsBuild reported 258 learning hours.</p><a href="achievements-portrait.webp">Open full size <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+    <details class="portrait-data">
+      <summary>Read the portrait as text</summary>
+      <dl class="portrait-counts"><div><dt>IBM SkillsBuild</dt><dd>33</dd></div><div><dt>Anthropic</dt><dd>21</dd></div><div><dt>OpenAI Academy</dt><dd>3</dd></div><div><dt>IBM</dt><dd>5</dd></div><div><dt>Cisco</dt><dd>2</dd></div><div><dt>ISC2</dt><dd>1</dd></div></dl>
+      <p>The 65 entries include badges, certificates, coursework, a candidate status, and an award. Anthropic’s 21 records are 20 badges and one additional course completion. IBM’s five include the championship.</p>
+    </details>
+  </section>
   <section class="award" id="award" aria-labelledby="award-title">
     <div class="award-copy">
       <p class="eyebrow"><span></span> FEATURED ACHIEVEMENT</p>
       <h2 id="award-title">IBM AI<br>Racing League</h2>
       <p class="award-place">2026 · First place in the individual division</p>
-      <p>Atlas put my Python and data skills to work. I used track telemetry to understand where the controller gained or lost time, then tested changes with repeated runs.</p>
+      <p>How I use AI starts with the question, not the answer. For Atlas, the question was whether the controller could deliver a clean run under repeatable conditions. Telemetry and qualification runs are the evidence.</p>
       <div class="award-links">
         <a class="button" href="https://github.com/EtherTabu/atlas-torcs-racing/blob/main/docs/awards/ibm-ai-racing-league-champion-jordon-krane.pdf">View award certificate <span aria-hidden="true">↗</span></a>
         <a class="text-link" href="https://github.com/EtherTabu/atlas-torcs-racing/releases/tag/atlas-rc1-final">Qualified run and video <span aria-hidden="true">↗</span></a>
@@ -47,6 +59,14 @@
       <a class="plot" href="https://github.com/EtherTabu/atlas-torcs-racing/blob/main/evidence/path_and_delta.png"><img src="atlas-telemetry.webp" alt="Published Atlas telemetry chart showing the racing line and time delta" width="1050" height="525"></a>
       <figcaption>Recorded lap at Corkscrew · Zero recorded damage <a href="https://github.com/EtherTabu/atlas-torcs-racing/blob/main/evidence/path_and_delta.png">Open original <span aria-hidden="true">↗</span></a></figcaption>
     </figure>
+  </section>
+  <section class="atlas-method" aria-labelledby="method-title">
+    <div class="method-head"><p class="eyebrow"><span></span> THE STANDARD OF PROOF</p><h2 id="method-title">Make the result inspectable.</h2></div>
+    <ol class="method-steps">
+      <li><h3>Diagnose the timing</h3><p>Blocking logging could delay a control response. Moving that work out of the control loop separated a timing problem from the driving experiment.</p><a href="https://github.com/EtherTabu/atlas-torcs-racing/blob/main/docs/TIMING.md">Read the timing notes <span aria-hidden="true">↗</span></a></li>
+      <li><h3>Repeat with the same setup</h3><p>The release documents nine timing qualification runs and a normal simulator run with the same controller, parameters, track model, and assets.</p><a href="https://github.com/EtherTabu/atlas-torcs-racing/blob/main/evidence/qualification.json">Inspect the qualification record <span aria-hidden="true">↗</span></a></li>
+      <li><h3>Publish what held up</h3><p>The qualified Corkscrew lap was 84.388 seconds with zero recorded damage. The published package includes reproduction instructions, and the award certificate records the competition result.</p><a href="https://github.com/EtherTabu/atlas-torcs-racing#reproduce">Read the reproduction instructions <span aria-hidden="true">↗</span></a></li>
+    </ol>
   </section>
   <section id="learning" class="section" aria-labelledby="learning-title">
     <div class="section-head"><div><p class="eyebrow"><span></span> LEARNING JOURNEY</p><h2 id="learning-title">From study to application.</h2></div><p>Follow the evidence from core concepts to technical work and a documented competition result.</p></div>
